@@ -1,7 +1,5 @@
 
-## April 12th
-
-* Discussion on the Problem Statement
+## May 03rd
 
 ## April 19th
 
@@ -20,5 +18,70 @@
 * Reproduce the result from the paper.
 * Load the dataset and make it run.
 
+## April 12th
 
-## May 03rd
+* Discussion on the Problem Statement
+
+## March 08
+
+* Last Meeting Follow-up, Week 06, 10/02/2022
+* Overview of the paper.
+* Review of code elements.
+* Overview of the proposal.
+* Cost volume computation.
+* Able to run the test.py
+* Dataset problem. 
+* encoder(left_image_cuda, right_image_cuda, KRKiUV_cuda_T,KT_cuda_T) computation.
+* Epipolar geometry. Video lecture
+
+
+* Today's meeting, Week 07, 17/02/2022
+* Study gaussian processes
+* Learn GPplayer code
+* Next week's meeting agenda, Week 06, 
+* Talk about the multiview Multi-View Stereo by Temporal Nonparametric Fusion topic.
+
+## Feb 17th
+
+* Overview of the paper.
+* Cost volume construction.
+* Look at the rough view of the code.
+* The encoder architecture takes two images along with pose and camera parameters.
+* Learn about the encoder, decoder, and Gplayer function.
+* Read epipolar geometry notes.
+* Read about the gaussian process and prior.
+* Understand the cost volume computation.
+* Implement the MVDepthNet.
+* How is the Gaussian process used in this case?
+* Try to run the code.
+* Can we use the same model for semantic segmentation? (Highest expected output of the thesis, suggest a model or future work)
+* Is there any work on semantic segmentation using cost volume?
+* Can we run the code on an android phone?
+* Same architecture applied with a different dataset than the mentioned dataset?
+* Prepare a rough proposal and expected output of the master thesis?
+* Next week's meeting agenda, Week 06, 
+* Talk about the multiview Multi-View Stereo by Temporal Nonparametric Fusion topic.
+
+## Feb 01 
+
+* Master thesis topic discussion. 
+* Had a Rough overview of the topic from Deebul.
+* Today's meeting agenda, Week 05, 01/02/2022
+* Talk about the multiview Multi-View Stereo by Temporal Nonparametric Fusion topic.
+* Had a rough overview of the multi-view stereo depth estimation.
+* Disparity estimation basic concept understanding.
+* Looked through the code.
+* Cost volume estimation from MVDepth paper. (I didn’t understand fully)
+* Algorithm implementation code in IOS is not available. Contact the author??
+* How to go about starting the project??
+* Start with the literature??
+* Problem formulation??
+
+
+
+Next week meeting agenda, Week 06, 
+Talk about the multiview Multi-View Stereo by Temporal Nonparametric Fusion topic.
+
+
+
+
