@@ -15,6 +15,6 @@
 
 ## April 26th
 
-* No meeting
+* Make a markdown file to convert the python to java code
 
 ## May 03rd
