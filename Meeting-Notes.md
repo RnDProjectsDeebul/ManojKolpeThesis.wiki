@@ -16,5 +16,6 @@
 ## April 26th
 
 * Make a markdown file to convert the python to java code
+* Deploying python code on android
 
 ## May 03rd
