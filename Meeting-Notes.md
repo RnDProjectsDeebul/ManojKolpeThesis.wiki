@@ -15,10 +15,10 @@
 
 ## April 26th
 
-* Make a markdown file to convert the python to java code
-* Deploying python code on android
-* Reproduce the result from the paper -
-* Load the dataset and make it run - 
+* Make a markdown file to convert the python to java code.
+* Deploying python code on android.
+* Reproduce the result from the paper.
+* Load the dataset and make it run.
 
 
 ## May 03rd
