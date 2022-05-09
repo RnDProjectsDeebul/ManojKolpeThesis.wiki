@@ -3,6 +3,14 @@
 ## May 03rd
 * Discussed the different ways of deploying a PyTorch model on the android
 * Work on the milestones
+
+## April 26th
+
+* Make a markdown file to convert the python to java code.
+* Deploying python code on android.
+* Reproduce the result from the paper.
+* Load the dataset and make it run.
+
 ## April 19th
 
 *  Discussion on the GitHub folder structure
@@ -12,13 +20,6 @@
 *  Can we run the deep learning model on the android device?
 *  How Gaussian process helps in the depth estimation algorithm
 *  Target to reproduce the result from the pretrained model
-
-## April 26th
-
-* Make a markdown file to convert the python to java code.
-* Deploying python code on android.
-* Reproduce the result from the paper.
-* Load the dataset and make it run.
 
 ## April 12th
 
