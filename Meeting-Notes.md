@@ -1,10 +1,12 @@
-
+## May 10th
+* 
 ## May 03rd
-
+* Discussed the different ways of deploying a PyTorch model on the android
+* Work on the milestones
 ## April 19th
 
 *  Discussion on the GitHub folder structure
-*  Discussed the extraction of images, quaternions, translation matrix from the android device
+*  Discussed the extraction of images, quaternions, and translation matrix from the android device
 *  What is the baseline for the captured image?
 *  We don't need to store the data for real-time application
 *  Can we run the deep learning model on the android device?
