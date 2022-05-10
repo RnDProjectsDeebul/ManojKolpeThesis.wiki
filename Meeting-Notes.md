@@ -1,5 +1,8 @@
 ## May 10th
-* 
+* Add block diagram to deployment markdown file. 
+* Forward snowballing (Check the paper citation) also check the papers that are cited
+* Literature review. 1. General Multi-view stereo (Select stereo correspondence, cost) 2. Depth estimation (Monocular, stereo, passive, active, mobile) 3. Android deployment
+
 ## May 03rd
 * Discussed the different ways of deploying a PyTorch model on the android
 * Work on the milestones
