@@ -1,3 +1,30 @@
+## May 12th 
+
+### Feedback 
+
+Presentation ok ok 
+	- Not aligned
+	- Images at random location
+	- Its ok for a discussion but still you can make it a habit now so that in defense u don't make the mistakes
+        - Explanations were not crisp . Good for first time but we need a crisp well-rehearsed explanation of the methods and the techniques especially of the MVS paper.
+
+1. Example image is not good 
+	- We need a better example image
+
+2. The introduction is way too high level . 
+	- Too much ground to cover to reach to actual topic  
+
+3. Animate the MVS architecture . 
+
+4. The explanation of the mobile development needs a way better diagram (pipeline diagram) . 
+and also needs to be animated  . while you talk .
+
+Research Questions : 
+	RQ1 : Robustness MVS approaches 
+	RQ2 : Functionality testing using different cost volume, gaussian process
+	RQ3 : Cross application of MVS approach
+	
+
 ## May 10th
 * Add block diagram to deployment markdown file. 
 * Forward snowballing (Check the paper citation) also check the papers that are cited
