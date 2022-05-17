@@ -28,3 +28,4 @@ Points
 * More focus on the literature work
 * Unable to download all the data
 * Creating a baseline
+* Setting up the research questions
