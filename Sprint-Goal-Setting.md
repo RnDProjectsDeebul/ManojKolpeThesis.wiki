@@ -29,3 +29,4 @@ Points
 * Unable to download all the data
 * Creating a baseline
 * Setting up the research questions
+* Time for preparing the slides for presentation with the professor
