@@ -1,6 +1,6 @@
 
 # Sprint goals
-## MVS1 - Deadline - 15/06/2022
+## MVS2 - Deadline - 15/06/2022
 
 * ⏳ Understand the importance of the Gaussian process on the depth estimation
 * ⏳ Literature review on the multi-view stereo
