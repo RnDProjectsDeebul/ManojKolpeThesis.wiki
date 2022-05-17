@@ -7,9 +7,9 @@
 * - [ ] Reproduce the result from the paper 
 * ⏳ Load the dataset and make it run 
 * ⏳ Download the dataset
-* Understand the differences between MVS approach and MVDepthnet
-* Different methods to construct the cost volume
-* Create a baseline
+* - [ ] Understand the differences between MVS approach and MVDepthnet
+* - [ ] Different methods to construct the cost volume
+* - [ ] Create a baseline
 
 ## MVS1 - Deadline - 15/05/2022
 
