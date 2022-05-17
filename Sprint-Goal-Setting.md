@@ -1,5 +1,16 @@
 
 # Sprint goals
+## MVS1 - Deadline - 15/06/2022
+
+* ⏳ Understand the importance of the Gaussian process on the depth estimation
+* ⏳ Literature review on the multi-view stereo
+* - [ ] Reproduce the result from the paper 
+* ⏳ Load the dataset and make it run 
+* ⏳ Download the dataset
+* Understand the differences between MVS approach and MVDepthnet
+* Different methods to construct the cost volume
+* Create a baseline
+
 ## MVS1 - Deadline - 15/05/2022
 
 * ☑️ Deploy the pretrained model on the android phone
