@@ -1,3 +1,20 @@
+
+## May 17th
+
+* Image related to depth estimation, two image multi-view, camera pose
+* Raise an issue related to the deployment in the android
+* Run the data using the code from demon GitHub page
+* Create a python pipeline in which we have single data we pass for two architecture and get the results and compare it.
+* https://github.com/robustrobotics/multi_view_stereonet
+* Download the data from https://github.com/lmb-freiburg/demon
+* Look for papers that use a fusion of information in latent space. 
+* Study of gaussian 
+* RQ2 Functionality testing using different cost volumes, Gaussian process -  split into two questions
+* RQ3 Cross application of MVS approach
+* Remove robustness
+* Comparison of MVS and latest paper result table in experiments and write a question and answer it.
+* Look for papers related to MVS using two images, fusion in latent space (Hybrid fusion), depth estimation
+
 ## May 12th 
 
 ### Feedback 
