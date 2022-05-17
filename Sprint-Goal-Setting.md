@@ -20,3 +20,11 @@
 * ☑️ Deploying python code on android
 * - [ ] Reproduce the result from the paper 
 * ⏳ Load the dataset and make it run 
+
+Points
+
+* Able to deploy on the android device
+* Proper setup of system for working
+* More focus on the literature work
+* Unable to download all the data
+* Creating a baseline
