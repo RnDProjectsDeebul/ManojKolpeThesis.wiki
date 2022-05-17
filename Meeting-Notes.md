@@ -1,6 +1,7 @@
 
 ## May 17th
 
+* Title - Efficient multi-view stereo depth estimation
 * Image related to depth estimation, two image multi-view, camera pose
 * Raise an issue related to the deployment in the android
 * Run the data using the code from demon GitHub page
