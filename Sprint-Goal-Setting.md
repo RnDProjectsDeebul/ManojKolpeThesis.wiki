@@ -6,7 +6,7 @@
 * ⏳ Literature review on the multi-view stereo
 * - [ ] Reproduce the result from the paper 
 * ⏳ Load the dataset and make it run 
-* ⏳ Download the dataset
+* ☑️ Download the dataset
 * - [ ] Understand the differences between MVS approach and MVDepthnet
 * - [ ] Different methods to construct the cost volume
 * - [ ] Create a baseline
