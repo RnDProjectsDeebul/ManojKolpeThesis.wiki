@@ -1,3 +1,24 @@
+## May 24th
+
+Fine-tuning research questions
+* Question type: Characterization: Result: Qualitative and descriptive models
+* What are the works on state-of-the-art temporal nonparametric fusion?
+* How are the results from RQ1 compared with each other to perform temporal fusion?
+* Can we cross-transfer the temporal nonparametric fusion to the other tasks, such as object detection or segmentation?
+* Can we cross-transfer the temporal nonparametric fusion to the segmentation?
+* How is improving the resolution of the monocular image depth map in comparison with the state of the art resolution improving architecture?
+* How is incorporating cost volume on the decoder of temporal fusion improve the resolution of the depth map?
+* What is the work present in the temporal fusion domain?
+* Is the temporal nonparametric fusion architecture results reproducible?
+* What are the different error metrics available for the monocular depth estimation?
+* Question type: Discrimination: Result:System 
+* How is the result obtained from incorporating a new error metric in temporal nonparametric monocular depth estimation in comparison with the previous work on monocular depth estimation?
+* Methods/Means: Analytical model
+* Can we incorporate adaptive thin volumes (ATVs) on the decoder of temporal nonparametric fusion to improve the resolution of the depth images? (Work is done in typical encoder-decoder architecture but no work is done with the temporal nonparametric fusion)
+* Comparison of results obtained by incorporating adaptive thin volumes on decoder with the resolution of the image obtained from standard depth estimation algorithm.
+* Can we incorporate temporal nonparametric fusion to the SegNet to perform segmentation of the input images? (No work is done with temporal nonparametric fusion on the encoder and decoder architecture with segmentation)
+* Comparison of results from this architecture to the standard segmentation architecture.
+* Can we perform image classification with temporal image data with the fusion of information in the latent space using the Gaussian process?
 
 ## May 17th
 
