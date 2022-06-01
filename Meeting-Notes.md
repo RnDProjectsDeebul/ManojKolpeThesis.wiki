@@ -1,3 +1,10 @@
+## May 31st
+
+*  Mail to professor
+*  Fine with the research questions
+*  Downloaded the dataset
+*  Temporal fusion + Low computational device
+
 ## May 24th
 
 Fine-tuning research questions
