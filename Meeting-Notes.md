@@ -1,3 +1,31 @@
+## June 3rd 
+### Feedback 
+# Feedback
+
+1. Now your work has nothing to do with 3D reconstruction 
+2. Application area is wrong 
+3. Our goal is not 3D reconstruction 
+Conclusion:
+       - Change your introduction of the topic focus on the 2 things you said you will do
+       - Semantic segmentation
+       - Temporal fusion using camera poses
+       - Efficient 
+4. Focus on what the meeting is : 
+Its not a dumping exercise . Let me dump whatever I know in this meeting .
+So the meeting was to sell the research question to the professor. 
+To sell him why the problem is important.
+Keep the slides on what you have done till now as backup and show if he asks.  
+
+
+Questions : 
+1. Not interested in depth estimation 
+2. Only for segmentation 
+3. Had an implementation for android  Did you use IMU ? 
+4. **Sample the Gaussian process**
+5. Interesting question Impact of Kernels .
+    - Do we need to retrain when we change the kernel ? ? 
+
+ 
 ## May 31st
 
 *  Mail to professor
