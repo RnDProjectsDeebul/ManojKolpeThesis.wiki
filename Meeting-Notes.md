@@ -5,11 +5,11 @@
 1. Now your work has nothing to do with 3D reconstruction 
 2. Application area is wrong 
 3. Our goal is not 3D reconstruction 
-Conclusion:
-       - Change your introduction of the topic focus on the 2 things you said you will do
-       - Semantic segmentation
-       - Temporal fusion using camera poses
-       - Efficient 
+4. Conclusion:
+    * Change your introduction of the topic focus on the 2 things you said you will do
+      - Semantic segmentation
+      - Temporal fusion using camera poses
+      - Efficient 
 4. Focus on what the meeting is : 
 Its not a dumping exercise . Let me dump whatever I know in this meeting .
 So the meeting was to sell the research question to the professor. 
