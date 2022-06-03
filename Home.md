@@ -5,3 +5,10 @@ Welcome to the ManojKolpeThesis wiki!
 Semantic segmentation dataset
 * Cityscapes Dataset
 * Mammography dataset 
+* NYUv2
+
+Accuracy metric for semantic segmentation
+* Pixel Accuracy (PA)
+* Mean Pixel Accuracy (MPA)
+* Mean Intersection over Union (MIoU)
+* Frequency Weighted Intersection over Union (FWIoU)
