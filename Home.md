@@ -2,6 +2,11 @@ Welcome to the ManojKolpeThesis wiki!
 
 * [How to do research](https://www.slideshare.net/iivanoo/20162017-research-in-software-engineering)
 
+Potential paper topics
+
+* Literature review on temporal fusion
+* Efficient semantic segmentation with temporal fusion
+
 Semantic segmentation dataset
 * Cityscapes Dataset
 * Mammography dataset 
