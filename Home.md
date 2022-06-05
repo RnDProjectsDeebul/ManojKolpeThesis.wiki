@@ -12,6 +12,10 @@ Semantic segmentation dataset
 * Mammography dataset 
 * NYUv2
 
+Semantic segmentation dataset with camera poses
+* https://rll.berkeley.edu/bigbird/access.html
+* 
+
 Accuracy metric for semantic segmentation
 * Pixel Accuracy (PA)
 * Mean Pixel Accuracy (MPA)
