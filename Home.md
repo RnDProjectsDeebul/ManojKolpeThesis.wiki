@@ -18,6 +18,9 @@ Semantic segmentation dataset with camera poses
 * https://www.apeer.com/home/
 * https://neptune.ai/blog/image-segmentation
 
+Encoder decoder based semantic segmentation model with pretrained weights
+* https://github.com/orsic/swiftnet
+
 Accuracy metric for semantic segmentation
 * Pixel Accuracy (PA)
 * Mean Pixel Accuracy (MPA)
