@@ -8,7 +8,8 @@ Potential paper topics
 * Efficient semantic segmentation with temporal fusion
 
 Semantic segmentation dataset
-* Cityscapes Dataset
+* Cityscapes Dataset - https://github.com/mcordts/cityscapesScripts
+* http://www.scan-net.org/
 * Mammography dataset 
 * NYUv2
 
