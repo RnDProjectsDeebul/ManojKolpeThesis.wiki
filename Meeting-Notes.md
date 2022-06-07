@@ -1,3 +1,14 @@
+## June 7th
+
+* Create a baseline with U-Net and train it with cityscape dataset
+* Add Gaussian in the the latent space
+* Mail to Prof.Nico and Prof. Houben with the research question and proposal
+* Research about the cost volume addition on the input by taking idea from MVS temporal nonparameteric fusion
+* Single and hybrid temporal fusion.
+* Create a bunch of dataset with respect to segmentation along with the camera poses.
+* Evaluation by either taking two or three consecutive images and check how they changes.
+
+
 ## June 3rd 
 ### Feedback 
 # Feedback
