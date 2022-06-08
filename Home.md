@@ -29,6 +29,9 @@ Semantic segmentation dataset with sequence data
 * Stanford-2D-3D-Semantic dataset - http://buildingparser.stanford.edu/dataset.html
 * Create your own dataset
 
+Semantic segmentation dataset RGBD benchmark
+* https://github.com/Yangzhangcst/RGBD-semantic-segmentation
+
 Encoder decoder based semantic segmentation model with pretrained weights
 * https://github.com/orsic/swiftnet
 
