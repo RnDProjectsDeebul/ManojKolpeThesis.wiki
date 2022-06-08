@@ -43,5 +43,7 @@ Accuracy metric for semantic segmentation
 
 ![Screenshot 2022-06-03 at 01 04 51](https://user-images.githubusercontent.com/15636057/172735249-37078940-147d-4445-8abf-2e5e8af0270f.png)
 ![image](https://user-images.githubusercontent.com/15636057/172735329-b2891c1a-883c-439c-be75-72fd9893b9f1.png)
+
+### Paper+implementation - https://github.com/DeepSceneSeg/SSMA
 ![Screenshot 2022-06-09 at 01 40 43](https://user-images.githubusercontent.com/15636057/172735362-d056520a-c820-42eb-a2b1-f20e6a1b9430.png)
 
