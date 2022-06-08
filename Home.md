@@ -42,3 +42,5 @@ Accuracy metric for semantic segmentation
 * Frequency Weighted Intersection over Union (FWIoU)
 
 ![Screenshot 2022-06-03 at 01 04 51](https://user-images.githubusercontent.com/15636057/172735249-37078940-147d-4445-8abf-2e5e8af0270f.png)
+![image](https://user-images.githubusercontent.com/15636057/172735329-b2891c1a-883c-439c-be75-72fd9893b9f1.png)
+
