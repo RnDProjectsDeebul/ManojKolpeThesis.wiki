@@ -25,9 +25,9 @@ Semantic segmentation dataset with camera poses
 
 Semantic segmentation dataset with sequence data
 * Cityscapes Dataset - https://github.com/mcordts/cityscapesScripts
-* https://github.com/ScanNet/ScanNet
-* http://buildingparser.stanford.edu/dataset.html
-
+* ScanNet - https://github.com/ScanNet/ScanNet
+* Stanford-2D-3D-Semantic dataset - http://buildingparser.stanford.edu/dataset.html
+* Create your own dataset
 
 Encoder decoder based semantic segmentation model with pretrained weights
 * https://github.com/orsic/swiftnet
