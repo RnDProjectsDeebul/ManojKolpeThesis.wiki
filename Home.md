@@ -7,6 +7,9 @@ Potential paper topics
 * Literature review on temporal fusion
 * Efficient semantic segmentation with temporal fusion
 
+Literature papers
+* Deep multimodal fusion for semantic image segmentation: A survey - https://www.sciencedirect.com/science/article/abs/pii/S0262885620301748
+
 Semantic segmentation dataset
 * Cityscapes Dataset - https://github.com/mcordts/cityscapesScripts
 * http://www.scan-net.org/
