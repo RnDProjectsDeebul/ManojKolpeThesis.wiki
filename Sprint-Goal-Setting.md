@@ -1,3 +1,10 @@
+# Sprint goals
+
+* Find one dataset
+* Focus on the first research question
+* Find a list of datasets for semantic segmentation with the camera dataset (Look for Synthetic dataset)
+* Evaluation of the model with and without the Gaussian process
+* Create a table of results
 
 # Sprint goals
 ## MVS2 - Deadline - 15/06/2022
