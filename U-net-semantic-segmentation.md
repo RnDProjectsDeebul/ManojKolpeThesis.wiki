@@ -16,6 +16,7 @@
 * CrossEntropyLoss()
 
 Step loss and epoch losses
+
 ![image](https://user-images.githubusercontent.com/15636057/173555177-f284b23b-c187-4c38-a178-1f54ea2b8803.png)
 
 ![image](https://user-images.githubusercontent.com/15636057/173555348-551b4150-a02f-413d-be41-f10de93fc2c6.png)
