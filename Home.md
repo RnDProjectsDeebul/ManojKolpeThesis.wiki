@@ -1,6 +1,6 @@
 Welcome to the ManojKolpeThesis wiki!
 
-##Project Timeline
+## Project Timeline
 
 ![Screenshot from 2022-06-14 09-26-49](https://user-images.githubusercontent.com/15636057/173519705-84cc6b35-e744-4ccb-a913-b363eff94c40.png)
 
