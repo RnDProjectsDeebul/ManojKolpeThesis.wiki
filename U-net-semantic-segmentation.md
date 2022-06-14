@@ -5,7 +5,7 @@
 * Implemented the U-Net
 * The architecture of U-Net is as below
 ----------------------------------------------------------------
-        Layer (type)               Output Shape         Param #
+        Layer (type)               Output Shape         Param 
 ================================================================
             Conv2d-1         [-1, 64, 256, 256]           1,792
               ReLU-2         [-1, 64, 256, 256]               0
