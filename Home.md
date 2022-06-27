@@ -40,6 +40,7 @@ Encoder decoder based semantic segmentation model with pretrained weights
 * https://github.com/orsic/swiftnet
 
 Accuracy metric for semantic segmentation
+* Class accuracy
 * Pixel Accuracy (PA)
 * Mean Pixel Accuracy (MPA)
 * Mean Intersection over Union (MIoU)
