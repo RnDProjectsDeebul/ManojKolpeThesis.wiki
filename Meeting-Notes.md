@@ -1,3 +1,19 @@
+
+* Check on validation of temporal fusion
+* Train on one sequence and test on another sequence
+* How many sequences in the scannet dataset
+* Dataloader that works on multiple sequence
+* Create a dataset sequence loader
+* Sequence loader
+* Multi sequence, set of 2,3,4,5. Analysis of the impact of the gplayer
+* IOU
+* Accuracy 
+* Precision
+* ROC curve
+* AUC curve
+* Replica dataset, habitat
+* Common framework for dataset loader
+
 ## June 7th
 
 * Create a baseline with U-Net and train it with cityscape dataset
