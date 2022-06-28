@@ -20,6 +20,9 @@ Semantic segmentation dataset
 * Mammography dataset 
 * NYUv2
 
+The dataset should contain the world, vehicle, and camera coordinates in case of data related to road. But in most cases, the world coordinate is not given.
+https://www.mathworks.com/help/driving/ug/coordinate-systems.html
+
 Semantic segmentation dataset with camera poses
 
 * https://rll.berkeley.edu/bigbird/access.html
