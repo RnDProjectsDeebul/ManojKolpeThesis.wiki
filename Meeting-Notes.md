@@ -1,4 +1,4 @@
-
+## June 28th
 * Check on validation of temporal fusion
 * Train on one sequence and test on another sequence
 * How many sequences in the scannet dataset
