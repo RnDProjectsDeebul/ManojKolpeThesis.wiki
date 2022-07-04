@@ -50,6 +50,8 @@ Accuracy metric for semantic segmentation
 * Frequency Weighted Intersection over Union (FWIoU)
 
 ![Screenshot 2022-06-03 at 01 04 51](https://user-images.githubusercontent.com/15636057/172735249-37078940-147d-4445-8abf-2e5e8af0270f.png)
+![Screenshot from 2022-07-04 09-43-47](https://user-images.githubusercontent.com/15636057/177107357-749fe561-96d5-415d-b8c3-584b0427bbda.png)
+
 ![image](https://user-images.githubusercontent.com/15636057/172735329-b2891c1a-883c-439c-be75-72fd9893b9f1.png)
 
 ### Paper+implementation - https://github.com/DeepSceneSeg/SSMA
