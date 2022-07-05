@@ -1,3 +1,13 @@
+## July 5th
+* Look at the paper on Infinite-Horizon Gaussian Processes
+* Gaussian process regression
+* Link to Gaussian process and linear regression
+* Linear regression with Gaussian process
+* Evaluation chapter, each section with the research question and result for that, and conclusion of that research question. 
+* Evaluation is the important part
+* U-net with temporal fusion and W-Net compare the results
+* Evaluation removes the checking of results in the third sequence in the vanilla model
+
 ## June 28th
 * Check on validation of temporal fusion
 * Train on one sequence and test on another sequence
