@@ -57,3 +57,6 @@ Accuracy metric for semantic segmentation
 ### Paper+implementation - https://github.com/DeepSceneSeg/SSMA
 ![Screenshot 2022-06-09 at 01 40 43](https://user-images.githubusercontent.com/15636057/172735362-d056520a-c820-42eb-a2b1-f20e6a1b9430.png)
 
+
+## Gaussian process
+https://www.cs.ubc.ca/~nando/540-2013/lectures.html
