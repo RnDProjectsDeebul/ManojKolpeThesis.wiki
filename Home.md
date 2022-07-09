@@ -60,3 +60,4 @@ Accuracy metric for semantic segmentation
 
 ## Gaussian process
 https://www.cs.ubc.ca/~nando/540-2013/lectures.html
+https://www.youtube.com/watch?v=4vGiHC35j9s&list=PLE6Wd9FR--EdyJ5lbFl8UuGjecvVw66F6&index=8
