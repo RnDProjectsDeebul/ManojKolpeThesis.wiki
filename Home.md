@@ -63,3 +63,18 @@ Accuracy metric for semantic segmentation
 - https://www.youtube.com/watch?v=4vGiHC35j9s&list=PLE6Wd9FR--EdyJ5lbFl8UuGjecvVw66F6&index=8
 
 Test output $k^*$is nothing but the input itself where we want to get the updated values
+
+![image](https://user-images.githubusercontent.com/15636057/178146006-df5f36ea-22cc-47a0-859a-f712203092ba.png)
+![image](https://user-images.githubusercontent.com/15636057/178146027-556fedce-b3fa-4919-aeae-d3691757dd5b.png)
+![image](https://user-images.githubusercontent.com/15636057/178146070-8a5570a7-c6bb-4ac1-9962-d6a88d9c8b1e.png)
+
+As per the original equation, the mean of the noisy Gaussian regression is given by
+ 
+![image](https://user-images.githubusercontent.com/15636057/178146090-208732f5-1376-4b47-967b-f8f2644df39d.png)
+
+where k star transpose is the test point kernel and x star is the test point, however, in our case, the test point is the input point itself. So we multiply the kernel K by the below equation
+![image](https://user-images.githubusercontent.com/15636057/178146229-e381f793-dd84-4eb0-9ded-df13adc88862.png)
+
+The above equation can be solved by framing it as AX=B where B = y and A = (K+sigma2*I)
+
+
