@@ -1,6 +1,14 @@
 # Sprint goals 15/08/2022
 
-* 
+* Evaluation with Gaussian process, result, and summary of the results
+* Datalaoder for three datasets, test case for loading and visualizing
+* Train on all the data, results
+* COnfusion matrix
+* How to compare single-frame segmentation (Vanilla) vs. multi-frame segmentation (Latent frame fusion, GP)
+* Visualize the output
+* Extended goals: Experiment with two dataset
+* Improve the code structure and convert to .py and import it.
+
 # Sprint goals 15/07/2022
 
 * Find one dataset
