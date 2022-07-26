@@ -1,3 +1,7 @@
+## July 26th
+
+* No meeting
+
 ## July 5th
 * Look at the paper on Infinite-Horizon Gaussian Processes
 * Gaussian process regression
