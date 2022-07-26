@@ -1,6 +1,10 @@
 ## July 26th
 
-* No meeting
+* Reduce sequences
+* Is the sequences related to each other
+* Augmentation to improve accuracy
+* Without augmentation
+* Reduce the time for epoch 
 
 ## July 5th
 * Look at the paper on Infinite-Horizon Gaussian Processes
