@@ -5,6 +5,7 @@
 *  https://github.com/davidtvs/pytorch-lr-finder
 *  Do it in the end: Learning scheduler, try two learning schedulers
 *  Total 186 sequences, 149 remaining for validation and testing.
+*  How to compare single-frame segmentation (Vanilla) vs. multi-frame segmentation (Latent frame fusion, GP)
 
 ## July 26th
 
