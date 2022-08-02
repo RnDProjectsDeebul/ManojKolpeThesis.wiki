@@ -1,5 +1,13 @@
 ## July 26th
 
+*  Weighted cross-entropy, focal loss, cross entropy run for 2 hr and check which works well
+*  AdamW, PyTorch learning rate finder
+*  https://github.com/davidtvs/pytorch-lr-finder
+*  Do it in the end: Learning scheduler, try two learning schedulers
+*  Total 186 sequences, 149 remaining for validation and testing.
+
+## July 26th
+
 * Reduce sequences
 * Is the sequences related to each other
 * Augmentation to improve accuracy
