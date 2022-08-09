@@ -1,4 +1,14 @@
-## July 26th
+## August 9th
+
+* Focus on single class : https://github.com/qubvel/segmentation_models.pytorch/blob/master/examples/cars%20segmentation%20(camvid).ipynb
+* One class accuracy
+* Plot the output
+* Which fusion method is good for scannet data?
+* LSTM shuffle = False
+* 100 epoch, every 20th epoch check for validation accuracy
+* Randomly select the sequence 
+
+## August 2nd
 
 *  Weighted cross-entropy, focal loss, cross entropy run for 2 hr and check which works well
 *  AdamW, PyTorch learning rate finder
