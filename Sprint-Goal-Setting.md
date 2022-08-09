@@ -1,5 +1,9 @@
 # Sprint goals 15/08/2022
 
+* Start with one research question and conduct an experiment on the same.
+
+# Sprint goals 15/08/2022
+
 * Evaluation with Gaussian process, result, and summary of the results
 * Datalaoder for three datasets, test case for loading and visualizing
 * Train on all the data, results
