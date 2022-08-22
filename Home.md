@@ -77,4 +77,7 @@ where k star transpose is the test point kernel and x star is the test point, ho
 
 The above equation can be solved by framing it as AX=B where B = y and A = (K+sigma2*I)
 
+High-Resolution Image Synthesis with Latent Diffusion Models
 
+1Ludwig Maximilian University of Munich & IWR, Heidelberg University, Germany Runway ML
+https://github.com/CompVis/latent-diffusion
