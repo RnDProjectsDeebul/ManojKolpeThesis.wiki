@@ -1,6 +1,7 @@
 # Sprint goals 15/09/2022
 
 * Start with one research question and conduct an experiment on the same.
+* Write a report of the first RQ1
 
 # Sprint goals 15/08/2022
 
