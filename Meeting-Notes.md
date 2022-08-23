@@ -1,3 +1,12 @@
+## August 23rd
+
+* No meeting this week. 
+* Updated the report on chapter 2
+* Start writing the result in the experimental section
+* Focus on the metrics and explain the results
+* Plot the covariance plot
+
+
 ## August 9th
 
 * Focus on single class : https://github.com/qubvel/segmentation_models.pytorch/blob/master/examples/cars%20segmentation%20(camvid).ipynb
