@@ -1,4 +1,4 @@
-## August 23rd
+## September 6th
 
 * Train on Furniture class for 10 epochs on vanilla, gp and lstm.
 
