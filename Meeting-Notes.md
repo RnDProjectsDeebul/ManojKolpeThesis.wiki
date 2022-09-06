@@ -1,5 +1,9 @@
 ## August 23rd
 
+* Combine the classes. 
+
+## August 23rd
+
 * No meeting this week. 
 * Updated the report on chapter 2
 * Start writing the result in the experimental section
