@@ -1,6 +1,8 @@
 ## September 6th
 
 * Train on Furniture class for 10 epochs on vanilla, gp and lstm.
+* Learning rate scheduler
+* Tensorboard
 
 ## August 23rd
 
