@@ -1,6 +1,6 @@
 ## August 23rd
 
-* Combine the classes. 
+* Train on Furniture class for 10 epochs on vanilla, gp and lstm.
 
 ## August 23rd
 
