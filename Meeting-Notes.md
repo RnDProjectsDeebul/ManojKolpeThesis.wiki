@@ -1,3 +1,12 @@
+## September 20th
+
+* Transformers.
+* W-net.
+* U-net.
+* Vkitti result should be done.
+* Change the learning rate and loss function to improve the results of the scannet dataset.
+* Change the unet base model to improve the performance.
+
 ## September 6th
 
 * Train on Furniture class for 10 epochs on vanilla, gp and lstm.
