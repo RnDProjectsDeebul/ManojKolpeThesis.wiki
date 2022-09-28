@@ -1,6 +1,13 @@
+# Sprint goals 15/10/2022
+
+* Look at the format of the paper
+* Look at the BOP dataset challenges
+* Write a mid-term report
+
+
 # Sprint goals 15/09/2022
 
-* Start with one research question and conduct an experiment on the same.
+* Start with one research question and experiment on the same.
 * Write a report of the first RQ1
 
 # Sprint goals 15/08/2022
