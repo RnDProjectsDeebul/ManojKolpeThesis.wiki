@@ -1,3 +1,7 @@
+ Write the dataset variations.
+ Dice coefficient
+ 
+
 ## September 20th
 
 * Transformers.
