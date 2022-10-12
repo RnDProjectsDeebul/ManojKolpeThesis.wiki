@@ -1,7 +1,7 @@
- Write the dataset variations.
- Dice coefficient
+## October 12th
+* Write the dataset variations.
+* Dice coefficient
  
-
 ## September 20th
 
 * Transformers.
