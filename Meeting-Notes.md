@@ -1,4 +1,4 @@
-## October 12th
+## November 4th
 
 *  Experiment with the different batch sizes and the impact of the same on the output only for fog and morning
 *  List the memory footprint.
