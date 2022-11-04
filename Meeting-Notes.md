@@ -1,4 +1,10 @@
 ## October 12th
+
+*  Experiment with the different batch sizes and the impact of the same on the output only for fog and morning
+*  List the memory footprint.
+*  Take eight continuous sequences images and compare them with the vanilla, GP, and LSTM.
+
+## October 12th
 * Write the dataset variations.
 * Dice coefficient
  
