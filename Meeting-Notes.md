@@ -1,3 +1,8 @@
+## November 9th
+
+* Skipping of frames 
+* For the trained model change the batch size and see the results
+
 ## November 4th
 
 *  Experiment with the different batch sizes and the impact of the same on the output only for fog and morning
