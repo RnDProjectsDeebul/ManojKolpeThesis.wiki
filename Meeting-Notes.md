@@ -1,3 +1,16 @@
+## November 18th
+
+* Android in the beginning
+* State-of-the-art comparison compare with less computation
+* Temporal fusion with 3D convolution
+* Why only we are using a few temporal fusion
+* Block diagram in small size or if its standard, don't include it
+* Tell the diagram with numbers for the dataset
+* Small charts?
+* Dataset in google colab
+* Statement in slides, small, concise statements
+* Skipping the frames experiments
+
 ## November 9th
 
 * Skipping of frames 
